@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OIDC SPA Login</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <header>
+    <h1>DevMinds OIDC Auth App</h1>
+  </header>
+
+  <main class="main-content">
+    <div id="g_id_onload"
+         data-client_id="803597771783-shicbb7hqaq26e87qbqn66jks5671rkc.apps.googleusercontent.com"
+         data-callback="onGoogleLogin"
+         data-auto_prompt="false">
+    </div>
+
+    <div class="g_id_signin"
+         data-type="standard"
+         data-shape="pill"
+         data-theme="outline">
+    </div>
+
+    <section id="user-details" class="hidden">
+      <h2>Welcome, <span id="user-name"></span></h2>
+      <p><strong>Email:</strong> <span id="user-email"></span></p>
+    </section>
+  </main>
+
+  <script src="login-handler.js"></script>
+</body>
+</html>
